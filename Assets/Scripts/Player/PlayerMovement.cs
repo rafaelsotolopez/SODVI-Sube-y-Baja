@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -22,8 +21,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        float newY = rb.position.y
-            + movementInput * movementSpeed * Time.fixedDeltaTime;
+        float newY = rb.position.y + movementInput * movementSpeed * Time.fixedDeltaTime;
 
         newY = Mathf.Clamp(newY, minY, maxY);
 
